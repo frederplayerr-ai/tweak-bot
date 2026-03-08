@@ -66,7 +66,7 @@ https://aka.ms/dotnet-core-applaunch?missing_runtime=true&arch=x64&rid=win-x64&o
 Bitte installieren und den PC nicht neu starten, außer Windows verlangt es.
 
 **Tweaker Download:**  
-https://workupload.com/file/QnuVjYaRJUA
+https://workupload.com/file/ruk9up7rzZU
 
 ---
 
@@ -193,3 +193,4 @@ client.on("messageCreate", async (message) => {
 });
 
 client.login(process.env.DISCORD_TOKEN);
+
