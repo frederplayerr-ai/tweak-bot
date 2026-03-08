@@ -125,7 +125,7 @@ client.on("messageCreate", async (message) => {
         if (!targetUser) return message.reply("❌ Nutzung: !done @user");
 
         try {
-            const key = await createKey(30);
+            const key = await createKey(1);
 
             await targetUser.send({ embeds: [instructionsEmbed(key)] });
 
@@ -193,4 +193,5 @@ client.on("messageCreate", async (message) => {
 });
 
 client.login(process.env.DISCORD_TOKEN);
+
 
